@@ -1,0 +1,6 @@
+/venv
+*.gz
+
+__pycache__/
+
+*.nii
